@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
-import 'package:social_app/core/constants/app_strings.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:social_app/core/data/models/my_model.dart';
+import 'package:social_app/core/constants/app_strings.dart';
 
 
 class NotificationsModel extends MyModel {

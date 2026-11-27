@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
-import 'package:flutter/material.dart';
 import '../../di/service _locator.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../navigation/navigation_keys.dart';
 import '../domain/i_notification_service.dart';
 import 'package:firebase_core/firebase_core.dart';

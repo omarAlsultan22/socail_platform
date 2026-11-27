@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import '../repositories/profile_repository.dart';
 import '../../../../core/data/models/my_model.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';

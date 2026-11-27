@@ -1,13 +1,13 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../domain/enums/friendship_type.dart';
 import '../../../../../core/data/models/my_model.dart';
 import 'package:social_app/core/constants/app_sizes.dart';
 import 'package:social_app/core/constants/app_spaces.dart';
 import 'package:social_app/core/constants/app_colors.dart';
+import '../../../../../core/navigation/navigator_push.dart';
 import 'package:social_app/core/constants/app_paddings.dart';
 import 'package:social_app/core/constants/app_text_styles.dart';
 import '../../../../profile/presentation/screens/user_profile_screen.dart';
-import '../../../../../core/navigation/navigator_push.dart';
 import 'package:social_app/core/presentation/widgets/empty_state_widget.dart';
 
 

@@ -1,6 +1,6 @@
 import '../../mixins/auth_mixin.dart';
-import 'package:flutter/material.dart';
 import '../../screens/sign_up_screen.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../constants/auth_hints_texts.dart';
 import '../../../constants/auth_lables_texts.dart';
 import '../../../../../core/constants/app_paddings.dart';

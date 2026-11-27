@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:social_app/core/data/models/my_model.dart';
 import '../../domain/data_sources/shares_data_source.dart';
 import 'package:social_app/core/constants/app_strings.dart';

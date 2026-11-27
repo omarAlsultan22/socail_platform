@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import '../cubits/setup_friends_cubit.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/di/service _locator.dart';
 import '../widgets/layouts/setup_friends_layout.dart';

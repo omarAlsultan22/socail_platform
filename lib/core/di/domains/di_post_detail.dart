@@ -2,7 +2,6 @@ import '../../../features/post_detail/data/repositories_impl/post_detail_reposit
 import '../../../features/post_detail/data/data_sources/post_detail_data_source_impl.dart';
 import '../../../features/post_detail/domain/data_sources/post_detail_data_source.dart';
 import '../../../features/post_detail/domain/repositories/post_detail_repository.dart';
-import '../../../features/user_details/domain/use_cases/user_details_use_case.dart';
 import '../../../features/post_detail/domain/use_cases/post_detail_use_case.dart';
 import '../../../features/post_detail/presentation/cubits/post_detail_cubit.dart';
 import '../../services/domain/i_user_account_service.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../core/presentation/coordinators/post_syncable.dart';
 import '../../features/profile/presentation/cubits/posts_cubit.dart';

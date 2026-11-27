@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import '../../constants/app_sizes.dart';
+import 'package:material_ui/material_ui.dart';
 
 
 mixin PaginationMixin<T extends StatefulWidget> on State<T> {

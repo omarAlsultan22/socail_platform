@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import '../repositories/profile_repository.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import '../../../../core/data/models/paginated_posts.dart';

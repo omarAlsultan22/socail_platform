@@ -1,13 +1,13 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:social_app/core/themes/app_theme.dart';
 import 'package:social_app/core/constants/app_colors.dart';
 import 'package:social_app/core/constants/app_spaces.dart';
 import 'package:social_app/core/constants/app_strings.dart';
 import 'package:social_app/core/constants/app_borders.dart';
+import 'package:social_app/core/navigation/navigator_push.dart';
 import '../../../../public/presentation/screens/public_screen.dart';
 import '../../../../search/presentation/screens/search_screen.dart';
 import '../../../../profile/presentation/screens/my_profile_screen.dart';
-import 'package:social_app/core/navigation/navigator_push.dart';
 import '../../../../notifications/presentation/screens/notifications_screen.dart';
 import 'package:social_app/features/settings/presentation/screens/settings_screen.dart';
 import 'package:social_app/features/friendship/presentation/screens/friendship_screen.dart';

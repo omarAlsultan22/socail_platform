@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../../../core/constants/app_spaces.dart';
 import 'package:social_app/core/constants/app_colors.dart';
 import 'package:social_app/core/constants/app_borders.dart';
@@ -184,10 +184,10 @@ class _UserAccountLayoutState extends State<UserAccountLayout> with AuthMixin<Us
           controller: controller,
           keyboardType: keyboardType,
           decoration: InputDecoration(
+            filled: true,
             hintText: hint,
             hintStyle: TextStyle(color: AppColors.grey500),
             prefixIcon: Icon(icon, color: AppColors.amber700),
-            filled: true,
             fillColor: AppColors.grey700_50,
             border: OutlineInputBorder(
               borderRadius: AppBorders.borderRadius_12,

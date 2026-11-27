@@ -1,6 +1,6 @@
 import 'dart:async';
-import 'package:flutter/cupertino.dart';
 import '../states/friendship_state.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../domain/use_cases/friendship_use_case.dart';
 import '../../../../core/presentation/states/app_sub_states.dart';

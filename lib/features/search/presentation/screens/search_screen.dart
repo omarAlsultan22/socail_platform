@@ -1,6 +1,6 @@
 import '../cubits/search_cubit.dart';
-import 'package:flutter/material.dart';
 import '../utils/search_debouncer.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/di/service _locator.dart';
 import '../../../../core/presentation/widgets/states/loading_state_widget.dart';

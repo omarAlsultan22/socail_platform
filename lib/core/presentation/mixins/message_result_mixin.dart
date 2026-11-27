@@ -1,7 +1,7 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/scheduler.dart';
 import '../widgets/build_snack_bar.dart';
 import '../../data/models/message_result.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 
 
 mixin MessageResultMixin <T extends StatefulWidget> on State<T>{

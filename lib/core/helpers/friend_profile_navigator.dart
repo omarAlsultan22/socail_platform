@@ -1,5 +1,5 @@
-import 'package:flutter/cupertino.dart';
 import '../navigation/navigator_push.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import '../../features/main/presentation/cubits/main_cubit.dart';
 import 'package:social_app/core/services/data/session_service.dart';
 import '../../features/profile/presentation/screens/user_profile_screen.dart';

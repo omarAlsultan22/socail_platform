@@ -8,6 +8,7 @@ import '../../../../../core/constants/app_borders.dart';
 import '../../../../../core/constants/app_paddings.dart';
 import '../../../../../core/data/models/comment_model.dart';
 import 'package:social_app/core/utils/time_ago_helper.dart';
+import 'package:social_app/core/navigation/navigator_push.dart';
 import 'package:social_app/core/constants/app_text_styles.dart';
 import 'package:social_app/core/data/models/message_result.dart';
 import 'package:social_app/core/services/data/session_service.dart';
@@ -15,7 +16,6 @@ import '../../../../../core/presentation/widgets/comment_form.dart';
 import '../../../../../core/presentation/widgets/list_builder.dart';
 import 'package:social_app/core/helpers/friend_profile_navigator.dart';
 import 'package:social_app/core/presentation/widgets/exit_dialog_helper.dart';
-import 'package:social_app/core/navigation/navigator_push.dart';
 import '../../../comments_likes/presentation/screens/comments_likes_screens.dart';
 
 

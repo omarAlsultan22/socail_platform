@@ -1,6 +1,6 @@
 import '../cubits/main_cubit.dart';
-import 'package:flutter/material.dart';
 import '../widgets/layouts/main_layout.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:social_app/features/main/presentation/states/main_state.dart';
 

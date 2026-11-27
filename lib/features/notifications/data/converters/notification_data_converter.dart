@@ -1,5 +1,5 @@
-import 'package:flutter/cupertino.dart';
 import '../models/notification_model.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import '../../../../core/di/service _locator.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:social_app/core/constants/app_strings.dart';

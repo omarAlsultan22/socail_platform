@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../../../core/di/service _locator.dart';
 import 'package:social_app/core/themes/app_theme.dart';
 import '../../../../../core/data/models/post_model.dart';

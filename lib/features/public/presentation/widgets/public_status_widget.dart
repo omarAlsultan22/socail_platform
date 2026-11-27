@@ -1,5 +1,5 @@
 import 'layouts/status_layout.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:video_player/video_player.dart';
 import '../../../../../core/di/service _locator.dart';
 import 'package:social_app/core/constants/app_sizes.dart';
@@ -8,10 +8,10 @@ import 'package:social_app/core/constants/app_borders.dart';
 import 'package:social_app/core/constants/app_strings.dart';
 import 'package:social_app/core/constants/app_paddings.dart';
 import 'package:social_app/core/data/models/post_model.dart';
+import 'package:social_app/core/navigation/navigator_push.dart';
 import 'package:social_app/core/data/models/message_result.dart';
 import 'package:social_app/core/services/data/session_service.dart';
 import 'package:social_app/features/public/data/models/user_details.dart';
-import 'package:social_app/core/navigation/navigator_push.dart';
 
 
 class PublicStateWidget extends StatefulWidget {

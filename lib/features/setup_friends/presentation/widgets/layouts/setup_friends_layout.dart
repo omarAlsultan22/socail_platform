@@ -1,12 +1,12 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../../../core/data/models/my_model.dart';
 import 'package:social_app/core/constants/app_colors.dart';
 import 'package:social_app/core/constants/app_constants.dart';
+import 'package:social_app/core/navigation/navigator_push.dart';
 import '../../../../main/presentation/screens/main_screen.dart';
 import 'package:social_app/core/data/models/message_result.dart';
 import '../../../../../core/presentation/widgets/list_builder.dart';
 import '../../../../../core/presentation/widgets/layouts/user_row_layout.dart';
-import 'package:social_app/core/navigation/navigator_push.dart';
 
 
 class AddNewFriendsLayout extends StatefulWidget {

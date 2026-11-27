@@ -1,5 +1,5 @@
-import 'package:flutter/cupertino.dart';
 import '../../data/models/user_details.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:social_app/core/data/models/post_model.dart';
 import 'package:social_app/core/presentation/widgets/empty_state_widget.dart';
